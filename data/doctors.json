@@ -1,0 +1,52 @@
+[
+  {
+    "id": "dr001",
+    "name": "ڈاکٹر احمد خان",
+    "name_en": "Dr. Ahmed Khan",
+    "specialization": "جنرل فزیشن",
+    "specialization_en": "General Physician",
+    "available_days": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+    "available_slots": ["09:00", "09:30", "10:00", "10:30", "11:00", "11:30", "14:00", "14:30", "15:00", "15:30"],
+    "fee": 500
+  },
+  {
+    "id": "dr002",
+    "name": "ڈاکٹر فاطمہ علی",
+    "name_en": "Dr. Fatima Ali",
+    "specialization": "امراض اطفال",
+    "specialization_en": "Pediatrician",
+    "available_days": ["Monday", "Wednesday", "Friday"],
+    "available_slots": ["10:00", "10:30", "11:00", "11:30", "12:00", "15:00", "15:30", "16:00"],
+    "fee": 700
+  },
+  {
+    "id": "dr003",
+    "name": "ڈاکٹر محمد یوسف",
+    "name_en": "Dr. Muhammad Yusuf",
+    "specialization": "امراض قلب",
+    "specialization_en": "Cardiologist",
+    "available_days": ["Tuesday", "Thursday", "Saturday"],
+    "available_slots": ["09:00", "09:30", "10:00", "10:30", "11:00", "14:00", "14:30", "15:00"],
+    "fee": 1200
+  },
+  {
+    "id": "dr004",
+    "name": "ڈاکٹر عائشہ صدیقی",
+    "name_en": "Dr. Aisha Siddiqui",
+    "specialization": "امراض جلد",
+    "specialization_en": "Dermatologist",
+    "available_days": ["Monday", "Tuesday", "Thursday", "Saturday"],
+    "available_slots": ["10:00", "10:30", "11:00", "11:30", "14:00", "14:30", "15:00", "15:30"],
+    "fee": 800
+  },
+  {
+    "id": "dr005",
+    "name": "ڈاکٹر عمر فاروق",
+    "name_en": "Dr. Umar Farooq",
+    "specialization": "ہڈیوں کے امراض",
+    "specialization_en": "Orthopedist",
+    "available_days": ["Wednesday", "Thursday", "Friday", "Saturday"],
+    "available_slots": ["09:00", "09:30", "10:00", "10:30", "11:00", "11:30", "14:00", "14:30"],
+    "fee": 1000
+  }
+]
