@@ -1,12 +1,15 @@
 # src/main.py
 
-from fastapi import FastAPI, WebSocket, UploadFile
+from fastapi import FastAPI, WebSocket
 from agent.conversation import UrduHealthcareAgent
 from services.stt_service import UrduSTTService
 from services.tts_service import UrduTTSService
+from transports.whatsapp_call import router as wa_router
 import uuid
 
 app = FastAPI(title="Urdu Healthcare Agent")
+app.include_router(wa_router)
+
 agent = UrduHealthcareAgent()
 stt = UrduSTTService()
 tts = UrduTTSService()
